@@ -1,0 +1,33 @@
+2026-01-22 17:39:09 INFO  [main] Program started
+2026-01-22 17:41:27 INFO  [main] Program started
+2026-01-22 17:41:29 INFO  [tagcounter] Downloading HTML: fd
+2026-01-22 17:50:26 INFO  [main] Program started
+2026-01-22 17:50:29 INFO  [fileservice] Finding line with max words: d
+2026-01-22 17:50:29 WARN  [fileservice] File not found: d
+2026-01-22 17:50:29 ERROR [main] Unhandled error: Файл не знайдено: d
+java.io.FileNotFoundException: Файл не знайдено: d
+	at FileService.findLineWithMaxWords(FileService.java:18)
+	at Main.main(Main.java:30)
+2026-01-22 17:51:24 INFO  [fileservice] Decrypt: src\files\1 -> srv
+2026-01-22 17:51:44 INFO  [tagcounter] Downloading HTML: g
+2026-01-22 17:51:45 ERROR [main] Unhandled error: URI with undefined scheme
+java.lang.IllegalArgumentException: URI with undefined scheme
+	at java.net.http/jdk.internal.net.http.common.Utils.newIAE(Utils.java:326)
+	at java.net.http/jdk.internal.net.http.HttpRequestBuilderImpl.checkURI(HttpRequestBuilderImpl.java:79)
+	at java.net.http/jdk.internal.net.http.HttpRequestBuilderImpl.<init>(HttpRequestBuilderImpl.java:55)
+	at java.net.http/java.net.http.HttpRequest.newBuilder(HttpRequest.java:325)
+	at TagCounter.download(TagCounter.java:56)
+	at TagCounter.countTags(TagCounter.java:22)
+	at Main.main(Main.java:65)
+2026-01-22 17:53:34 INFO  [tagcounter] Downloading HTML: https://example.com/this-page-does-not-exist
+2026-01-22 17:53:34 WARN  [tagcounter] HTTP error 404 while downloading https://example.com/this-page-does-not-exist
+2026-01-22 17:53:34 ERROR [main] Unhandled error: HTTP помилка: 404
+java.io.IOException: HTTP помилка: 404
+	at TagCounter.download(TagCounter.java:66)
+	at TagCounter.countTags(TagCounter.java:22)
+	at Main.main(Main.java:65)
+2026-01-22 17:55:03 INFO  [main] Program finished by user
+2026-01-22 17:55:07 INFO  [main] Program started
+2026-01-22 17:55:14 INFO  [main] Language changed to en
+2026-01-22 17:55:51 INFO  [fileservice] Encrypt: src\files\2 -> src\files\1
+2026-01-22 17:56:09 INFO  [main] Language changed to uk
